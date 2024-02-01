@@ -3,7 +3,7 @@ Welcome to the rdfsummit5 wiki!
 ## Summary
 
 * Dates: March 10-16, 2024
-* Venue & Accommodation: [Okuma resort](https://okumaresort.com/) in Okinawa
+* Venue & Accommodation: [Okuma resort](https://okumaresort.com/) in [Okinawa](https://maps.app.goo.gl/hTbM7Xrjxvtx5N7T6)
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
 
 ## Results
@@ -13,20 +13,20 @@ Welcome to the rdfsummit5 wiki!
 
 ## Objectives
 
-TL;DR The objective of this meeting is to consolidate knowledge graphs and genome graphs in a modern way for data sciences.
+**TL;DR:** The objective of this meeting is to innovate the integration of knowledge graphs and genome graphs to advance data sciences.
 
-The international [BioHackathon](http://biohackathon.org/) community has been collaborating for years on producing quality knowledge graphs in life sciences. These are interconnected by links, typed with ontologies, and modeled for capturing complex data structures precisely. However, it is still hard for end-users to make queries and obtain integrated results. To make this situation better, we can consider introducing several concepts, such as JSON-LD for utilizing JSON ecosystem like OpenSearch to retrieve an entire entry efficiently, and an upper-level layer of models from Biolink for aggregating data within the same category. This will help data scientists and application developers combine heterogeneous data for analyses and services. At the same time, so many complete genomes are already assembled and we are ready to build and interpret pangenome. To reveal the biological mechanisms from genotypes and phenotypes, multi-omics data integration is crucial.
+The international [BioHackathon](http://biohackathon.org/) community has collaborated for years on producing high-quality knowledge graphs in the life sciences. These graphs are interconnected through links, typed with ontologies, and modeled to capture complex data structures accurately. Despite these advancements, the challenge of executing queries and obtaining comprehensive results persists for end-users. To improve this situation, we propose the introduction of several concepts. Utilizing JSON-LD could leverage the JSON ecosystem for efficient data retrieval, like OpenSearch, and implementing an upper-level model layer from Biolink could facilitate the aggregation of data within the same category. This approach would enable data scientists and application developers to combine heterogeneous data more effectively for analysis and services. Concurrently, with many complete genomes already assembled, we are poised to construct and interpret pangenomes. The integration of multi-omics data is pivotal for elucidating the biological mechanisms from genotypes and phenotypes.
 
 * Resource layer
-  * [RDF-portal](https://rdfportal.org/) Hosts knowledge graphs directly reflecting data structures of the original databases
-  * [RDF-config](https://github.com/dbcls/rdf-config/) YAML-based tool that automatically generates queries, validators, and visualizations, also configures GraphQL endpoint with [Grasp](https://github.com/dbcls/grasp)
+  * [RDF-portal](https://rdfportal.org/) Hosts knowledge graphs that directly reflect the data structures of original databases.
+  * [RDF-config](https://github.com/dbcls/rdf-config/) A YAML-based automation tool for generating queries, validators, and visualizations, and for configuring a GraphQL endpoint with [Grasp](https://github.com/dbcls/grasp).
 * Model layer
-  * [Biolink](https://biolink.github.io/biolink-model/categories.html) Upper-level biological concepts with ontologies to be mapped from knowledge graphs
-  * [LinkML](https://linkml.io/) YAML-based tool that describes upper-level models and provides generators for other schemas
+  * [Biolink](https://biolink.github.io/biolink-model/categories.html) Provides models of upper-level biological concepts with ontologies to map from knowledge graphs.
+  * [LinkML](https://linkml.io/) A YAML-based modeling tool that outlines upper-level models and facilitates the generation of schemas in various formats.
 * Application layer
-  * [InterMine](http://intermine.org/) Provides a generic framework and query user interfaces for integrated data models
-  * [Pangenome](https://humanpangenome.org/) Reference genome graphs and toolkits such as [vg](https://github.com/vgteam/vg), [pggb](https://github.com/pangenome/pggb), [minigraph](https://github.com/lh3/minigraph), and [cactas](https://github.com/ComparativeGenomicsToolkit/cactus) with analysis tools such as [GFA tools](https://github.com/lh3/gfatools) and [Relate](https://myersgroup.github.io/relate/)
-  * [SpOdgi](https://github.com/pangenome/spodgi) and [sapfhir](https://github.com/JervenBolleman/sapfhir) combines genome graphs with knowledge graphs
+  * [InterMine](http://intermine.org/) Provides a generic framework and user interfaces for querying integrated data models.
+  * [Pangenome](https://humanpangenome.org/) Reference genome graphs and toolkits such as [vg](https://github.com/vgteam/vg), [pggb](https://github.com/pangenome/pggb), [minigraph](https://github.com/lh3/minigraph), and [cactas](https://github.com/ComparativeGenomicsToolkit/cactus), along with analysis tools such as [GFA tools](https://github.com/lh3/gfatools) and [Relate](https://myersgroup.github.io/relate/).
+  * [SpOdgi](https://github.com/pangenome/spodgi) and [sapfhir](https://github.com/JervenBolleman/sapfhir) bridge the gap between genome graphs and knowledge graphs.
 
 ### Schedule
 
