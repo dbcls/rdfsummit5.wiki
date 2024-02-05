@@ -57,6 +57,7 @@ International:
 * Robert Hoehndorf (King Abdullah University of Science and Technology)
 * Peter Heringer (Universität Tübingen)
 * Alberto Labaga (Barcelona Supercomputing Center)
+* Saeideh Ashouri (NCGM)
 * :
 
 Domestic:
