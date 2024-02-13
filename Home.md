@@ -71,7 +71,7 @@ Domestic:
 * Tazro Ohta (DBCLS)
 * Yuki Moriya (DBCLS)
 * Takatomo Fujisawa (DDBJ)
-* Yuichi Shiraishi (NCC) - 3/13
+* Yuichi Shiraishi (NCC) -3/13 only
 * Masashi Yokochi (PDBj)
 * Soichi Ogishima (ToMMo)
 * Mayumi Kamada (Kyoto University)
