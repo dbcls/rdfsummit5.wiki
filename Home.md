@@ -66,7 +66,6 @@ Domestic:
 
 * Toshiaki Katayama (BSI/DBCLS)
 * Shuichi Kawashima (DBCLS)
-* Tazro Ohta (DBCLS)
 * Yuki Moriya (DBCLS)
 * Takatomo Fujisawa (DDBJ)
 * Hikaru Nagazumi (Waseda University)
