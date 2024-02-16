@@ -49,8 +49,6 @@ Examples of resources that can be deployed:
 
 ### Participants
 
-(To be confirmed)
-
 International:
 
 * Gos Micklem (University of Cambridge and DBCLS)
