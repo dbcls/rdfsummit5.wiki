@@ -8,8 +8,9 @@ Welcome to the rdfsummit5 wiki!
 
 ## Results
 
-* [Discussion notes](to be prepared)
-* [Wrap up slides](to be prepared)
+* [Discussion notes](https://docs.google.com/document/d/141lxtU7CtHHZq2VR5Veqzo-U7InK0FE9YI4iPqJhCLw/edit?usp=sharing)
+* [Wrap up slides](https://docs.google.com/presentation/d/1vfpmbN-A6lmZ7r3dYtts5St8x4fOpSnsrGEcx70L0uc/edit?usp=sharing)
+* [Google drive](https://drive.google.com/drive/folders/1Gq3wu0-8oyMJpbahauTVDLSoEnDbyp20?usp=sharing)
 
 ## Objectives
 
