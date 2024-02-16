@@ -73,7 +73,7 @@ Domestic:
 * Hikaru Nagazumi (Waseda University)
 * Yuichi Shiraishi (NCC) 3/10-13 only
 * Tazro Ohta (Chiba U/DBCLS) 3/12-16 only
-* Soichi Ogishima (ToMMo)
+* Soichi Ogishima (ToMMo) 3/12-15 only
 * Mayumi Kamada (Kyoto University)
 * Akio Nagano (PENQE)
 * Naoko Takahashi (PENQE)
