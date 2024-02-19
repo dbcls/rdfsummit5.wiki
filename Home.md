@@ -75,6 +75,7 @@ Domestic:
 * Mayumi Kamada (Kyoto University)
 * Akio Nagano (PENQE)
 * Naoko Takahashi (PENQE)
+* Daisuke Satoh (KMNHS)
 * :
 
 ### Organizer
