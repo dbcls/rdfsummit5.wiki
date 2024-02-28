@@ -59,7 +59,7 @@ International:
 * Guillaume Bourque (McGill University and Kyoto University)
 * Robert Hoehndorf (King Abdullah University of Science and Technology)
 * Peter Heringer (Universität Tübingen)
-* Alberto Labaga (Barcelona Supercomputing Center)
+* Eric Prud'hommeaux ()
 * :
 
 Domestic:
