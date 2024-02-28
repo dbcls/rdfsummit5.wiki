@@ -59,7 +59,7 @@ International:
 * Guillaume Bourque (McGill University and Kyoto University)
 * Robert Hoehndorf (King Abdullah University of Science and Technology)
 * Peter Heringer (Universität Tübingen)
-* Eric Prud'hommeaux ()
+* Eric Prud'hommeaux (Janeiro Digital, France)
 * :
 
 Domestic:
