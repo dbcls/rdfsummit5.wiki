@@ -38,7 +38,7 @@ Examples of resources that can be deployed:
 * March 10 (Sun)
   * Arrival in Okinawa, stay at Naha city
 * March 11 (Mon)
-  * 9:30-12:00 Bus to the venue
+  * 10:00-12:00 Bus to the venue
   * 13:00-19:00 Discussion on topics
 * March 12-14 (Tue-Thr)
   * 9:00-19:00 Discussion, development, and analysis
